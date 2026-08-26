@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chat - Docente"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingBottom="20dp" />
+
+    <TextView
+        android:id="@+id/txtHistorialDocente"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="No hay mensajes todavía."
+        android:textSize="18sp"
+        android:padding="10dp" />
+
+    <EditText
+        android:id="@+id/edtMensajeDocente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Escribe una respuesta..."
+        android:inputType="text"
+        android:minHeight="50dp" />
+
+    <Button
+        android:id="@+id/btnEnviarEstudiante"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enviar al estudiante"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>
